@@ -1,0 +1,37 @@
+.filterContainer {
+  display: flex;
+  gap: 12px;
+  margin: 25px 0;
+  justify-content: center;
+  background: #f7fafc;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.filterContainer button {
+  padding: 10px 20px;
+  border: 2px solid #e2e8f0;
+  background: #f7fafc;
+  color: black;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  min-width: 110px;
+}
+
+.filterContainer button:hover {
+  border-color: #667eea;
+  color: black;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.filterContainer button.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-color: transparent;
+  color: black;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
